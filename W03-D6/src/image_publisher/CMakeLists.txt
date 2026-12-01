@@ -8,9 +8,10 @@ endif()
 find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(sensor_msgs REQUIRED)
+find_package(rcl_interfaces REQUIRED)
 
 add_executable(image_frame_publisher src/image_frame_publisher.cpp)
-ament_target_dependencies(image_frame_publisher rclcpp sensor_msgs)
+ament_target_dependencies(image_frame_publisher rclcpp sensor_msgs rcl_interfaces)
 
 install(TARGETS
   image_frame_publisher
