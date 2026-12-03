@@ -38,3 +38,8 @@ W03-D6/log/
 W03-D6/**/build/
 W03-D6/**/install/
 W03-D6/**/log/
+W04-D1/**/build/
+W04-D1/**/install/
+W04-D1/**/log/
+W04-D1/**/frames_*.pdf
+W04-D1/**/frames_*.gv
