@@ -4,7 +4,7 @@
   <name>ros2_monitor</name>
   <version>0.4.0</version>
   <description>Qt + rclcpp monitoring HMI with image, status panel and realtime charts</description>
-  <maintainer email="yyx@example.com">yyx</maintainer>
+  <maintainer email="2932437988@qq.com">yyx</maintainer>
   <license>MIT</license>
 
   <depend>rclcpp</depend>
