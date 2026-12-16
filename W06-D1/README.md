@@ -76,8 +76,6 @@ W06-D1/
 - [ ] `./build_and_run.sh` 走到 `----- READY -----`，并打印 `noVNC 页面 ... OK`
 - [ ] 浏览器打开 `http://127.0.0.1:6080/vnc.html?autoconnect=1` 能看到 Qt 窗口；若只看到 `Directory listing for /`，说明漏了 `/vnc.html`（首屏可能要等 2~3 秒图形栈起来）
 - [ ] Qt 窗口标题栏和最上面的状态栏都在（不被裁切）；三条曲线在动、`image fps` 约 30、`dropped: 0`  
-  |  |  |  
-  | --- | --- |
 - [ ] 中文标签正常显示（不是 `□□□` 方块）；容器里 `fc-list :lang=zh | head -3` 有文泉驿字体输出
 - [ ] `ros2 bag info bag/bag_demo` 显示三路 topic 都有消息
 - [ ] `file demo.gif` 输出含 `GIF image data`；`ffprobe demo.gif` 时长约等于录制秒数
