@@ -1,0 +1,7 @@
+作品集 #1 · ros2_monitor
+ROS 2 Humble + Qt 监控上位机 · 一条命令一键起
+────────────────────────────────
+/odom 100Hz · /scan 10Hz · /image_raw 30Hz
+Qt GUI 线程 + rclcpp executor 线程分离
+SPSC 环形缓存 256 · dropped: 0
+8 秒 bag 循环回放 · 中文界面 · 100Hz 不卡
