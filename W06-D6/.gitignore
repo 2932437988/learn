@@ -1,0 +1,24 @@
+# 构建 / 安装 / 日志：脚本现场生成，不进 tag
+build/
+build-*/
+install/
+install-*/
+log/
+logs/
+
+# 演示中间产物：demo.gif 是成品要保留，其他三个可重录
+demo_raw.mp4
+demo_subbed.mp4
+palette.png
+
+# bag：build_and_run.sh 首次运行自动生成
+bag/
+
+# 本地备份与 Python 缓存
+*.bak
+*.pyc
+__pycache__/
+
+# 自查 / 面试材料：只留本地，不推送
+SELF_CHECK.md
+interview/

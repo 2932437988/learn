@@ -1,0 +1,12 @@
+# W06-D1 · 放到 ~/yyx/W06-D1/.dockerignore
+# 目的：docker build 上下文只送源码，不送构建产物/日志/bag（bag 用 volume 挂载）。
+# 不排除 load_source.py：entrypoint 的 source 模式要用它。
+
+**/build/
+**/install/
+**/log/
+**/__pycache__/
+**/*.pyc
+bag/
+perf_logs/
+*.md
