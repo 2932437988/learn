@@ -74,3 +74,9 @@ W07-D3/queue_bench_tsan
 W07-D3/queue_bench_tsan_bug
 W07-D3/false_sharing
 W07-D3/shm_queue_notify
+W07-D4/refcount_slot
+W07-D4/refcount_slot_bug
+W07-D4/shm_refcount
+W07-D4/shm_refcount_bug
+W07-D4/flock_liveness
+W07-D4/lifecycle_edges
