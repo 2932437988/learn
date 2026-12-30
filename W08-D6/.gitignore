@@ -1,0 +1,17 @@
+# 编译产物与测试数据，不进版本库
+example
+benchmark
+w08_tests
+stress_check
+fault_check
+publisher_check
+subscriber_check
+layout_check
+w08_tests_asan
+w08_tests_tsan
+w08_tests_vg
+*.o
+bench/
+*.csvlayout_check
+publisher_check
+*.o
